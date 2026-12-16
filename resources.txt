@@ -5,6 +5,7 @@ GROUP BY + HAVING
 https://www.youtube.com/playlist?list=PLtgiThe4j67ohOAzRW_mi-AsLFmj35gxH
 
 
+
 Advanced Aggregations – SUM, MIN, MAX, COUNT DISTINCT
 https://www.youtube.com/playlist?list=PLtgiThe4j67ohOAzRW_mi-AsLFmj35gxH
 
